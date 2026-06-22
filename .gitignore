@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# FREDDY output (wird lokal erzeugt, nicht ins Repo)
+OUTPUT_TEXT_HIER/
+INPUT_HIER_REIN/*.md
+INPUT_HIER_REIN/*.txt
+INPUT_HIER_REIN/*.pdf
+INPUT_HIER_REIN/*.docx
+INPUT_HIER_REIN/*.epub
+INPUT_HIER_REIN/*.json
+INPUT_HIER_REIN/*.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ZIP-Exporte
+*.zip
