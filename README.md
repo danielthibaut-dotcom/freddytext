@@ -63,4 +63,4 @@ PDF / TXT / MD / DOCX / HTML / EPUB / JSON / CSV
 → OLLAMA-Ready Local Retrieval
 ```
 
-Wichtig: FREDDYtext ist v0.1 bewusst regelbasiert. Claims und Kausalkandidaten sind Kandidaten, keine wissenschaftlich endgültigen Aussagen.
+Wichtig: FREDDYtext ist in v0.1 bewusst regelbasiert. Claims und Kausalkandidaten sind Kandidaten, keine wissenschaftlich endgültigen Aussagen.
