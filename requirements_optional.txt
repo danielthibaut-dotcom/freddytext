@@ -1,0 +1,5 @@
+# FREDDYtext funktioniert ohne Pflicht-Abhängigkeiten.
+# Optional für bessere PDF-Extraktion:
+pypdf>=4.0.0
+# oder alternativ:
+PyPDF2>=3.0.0

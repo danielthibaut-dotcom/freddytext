@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FREDDYtext Evidence Card v0.1",
+  "type": "object",
+  "required": [
+    "evidence_id",
+    "source_chunk_id",
+    "supports_claim_id",
+    "evidence_type",
+    "quote_short"
+  ],
+  "properties": {
+    "evidence_id": {
+      "type": "string"
+    },
+    "source_chunk_id": {
+      "type": "string"
+    },
+    "supports_claim_id": {
+      "type": "string"
+    },
+    "evidence_type": {
+      "type": "string"
+    },
+    "quote_short": {
+      "type": "string"
+    }
+  }
+}

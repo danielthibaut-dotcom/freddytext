@@ -1,0 +1,43 @@
+node_id,node_type,label,properties_json
+TEXT_00001,source,TEXT_00001,{}
+TEXT_00001_CHUNK_00001,chunk,TEXT_00001_CHUNK_00001,{}
+ENTITY_00001,entity,Notation,{}
+ENTITY_00002,entity,"FREDDY Beispieltext
+
+Industrialisierung",{}
+ENTITY_00003,entity,Instrumentenbau,{}
+ENTITY_00004,entity,Materialien,{}
+ENTITY_00005,entity,Maschinen,{}
+ENTITY_00006,entity,Fertigungsprozesse,{}
+ENTITY_00007,entity,Lautstärkeideale,{}
+ENTITY_00008,entity,Dadurch,{}
+ENTITY_00009,entity,Orchesterklang,{}
+ENTITY_00010,entity,Rolle,{}
+ENTITY_00011,entity,Konzertsäle,{}
+ENTITY_00012,entity,Speicherung,{}
+ENTITY_00013,entity,Ideen,{}
+ENTITY_00014,entity,Aufführungspraxis,{}
+ENTITY_00015,entity,Unterricht,{}
+ENTITY_00016,entity,Repertoirebildung,{}
+ENTITY_00017,entity,Gleichzeitig,{}
+ENTITY_00018,entity,Interpretation,{}
+ENTITY_00019,entity,Körper,{}
+ENTITY_00020,entity,Atem,{}
+ENTITY_00021,entity,Raumakustik,{}
+ENTITY_00022,entity,Erwartung,{}
+ENTITY_00023,entity,Streaming,{}
+ENTITY_00024,entity,Produktion,{}
+ENTITY_00025,entity,Plattformlogiken Aufmerksamkeit,{}
+ENTITY_00026,entity,Songlängen,{}
+ENTITY_00027,entity,Introgestaltung,{}
+ENTITY_00028,entity,Veröffentlichungsrhythmen,{}
+ENTITY_00029,entity,FREDDY,{}
+ENTITY_00030,entity,Industrialisierung,{}
+CLAIM_00001,claim,"# FREDDY Beispieltext  Industrialisierung veränderte den Instrumentenbau, weil neue Materialien, Maschinen und präzisere",{}
+CLAIM_00002,claim,Dadurch änderte sich der Orchesterklang und die Rolle großer Konzertsäle wurde wichtiger.,{}
+CLAIM_00003,claim,"Notation ermöglichte die Speicherung musikalischer Ideen und beeinflusste Aufführungspraxis, Unterricht und Repertoirebi",{}
+CLAIM_00004,claim,"Streaming verändert musikalische Produktion, weil Plattformlogiken Aufmerksamkeit, Songlängen, Introgestaltung und Veröf",{}
+CAUSAL_00001,causal_candidate,"# FREDDY Beispieltext  Industrialisierung -> den Instrumentenbau, weil neue Materialien, Maschinen und pr",{}
+CAUSAL_00002,causal_candidate,UNRESOLVED_CAUSE_FROM_CLAIM -> Dadurch änderte sich der Orchesterklang und die Rolle großer,{}
+CAUSAL_00003,causal_candidate,"Notation ermöglichte die Speicherung musikalischer Ideen und -> Aufführungspraxis, Unterricht und Repertoirebildung",{}
+CAUSAL_00004,causal_candidate,"UNRESOLVED_CAUSE_FROM_CLAIM -> Streaming verändert musikalische Produktion, weil Plattforml",{}

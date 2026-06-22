@@ -1,0 +1,8 @@
+{
+  "source_id": "TEXT_00001",
+  "chunks_file": "ollama_chunks.jsonl",
+  "context_cards_file": "ollama_context_cards.jsonl",
+  "chunk_count": 1,
+  "claim_count": 4,
+  "note": "OLLAMA uses these files for local retrieval. FREDDY database remains the truth layer."
+}

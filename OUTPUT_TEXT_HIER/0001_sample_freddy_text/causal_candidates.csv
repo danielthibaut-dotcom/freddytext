@@ -1,0 +1,5 @@
+causal_id,claim_id,source_chunk_id,cause,process,musical_effect,mediating_variables,domain,confidence_score,review_status
+CAUSAL_00001,CLAIM_00001,TEXT_00001_CHUNK_00001,# FREDDY Beispieltext  Industrialisierung,linguistic_causal_relation,"den Instrumentenbau, weil neue Materialien, Maschinen und präzisere Fertigungsprozesse andere Lautstärkeideale ermöglichten",[],TECHNICAL_ECOLOGICAL,0.55,needs_human_review
+CAUSAL_00002,CLAIM_00002,TEXT_00001_CHUNK_00001,UNRESOLVED_CAUSE_FROM_CLAIM,requires_human_review,Dadurch änderte sich der Orchesterklang und die Rolle großer Konzertsäle wurde wichtiger.,[],UNMAPPED,0.30,needs_human_review
+CAUSAL_00003,CLAIM_00003,TEXT_00001_CHUNK_00001,Notation ermöglichte die Speicherung musikalischer Ideen und,linguistic_causal_relation,"Aufführungspraxis, Unterricht und Repertoirebildung",[],NOTATION_STORAGE,0.55,needs_human_review
+CAUSAL_00004,CLAIM_00004,TEXT_00001_CHUNK_00001,UNRESOLVED_CAUSE_FROM_CLAIM,requires_human_review,"Streaming verändert musikalische Produktion, weil Plattformlogiken Aufmerksamkeit, Songlängen, Introgestaltung und Veröffentlichungsrhythmen beeinflussen können.",[],MEDIA_TECHNOLOGY,0.30,needs_human_review

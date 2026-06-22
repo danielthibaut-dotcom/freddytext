@@ -1,0 +1,5 @@
+claim_id,source_chunk_id,claim_text,claim_type,domain,confidence,language
+CLAIM_00001,TEXT_00001_CHUNK_00001,"# FREDDY Beispieltext  Industrialisierung veränderte den Instrumentenbau, weil neue Materialien, Maschinen und präzisere Fertigungsprozesse andere Lautstärkeideale ermöglichten.",causal_candidate,TECHNICAL_ECOLOGICAL,medium,de
+CLAIM_00002,TEXT_00001_CHUNK_00001,Dadurch änderte sich der Orchesterklang und die Rolle großer Konzertsäle wurde wichtiger.,causal_candidate,UNMAPPED,medium,de
+CLAIM_00003,TEXT_00001_CHUNK_00001,"Notation ermöglichte die Speicherung musikalischer Ideen und beeinflusste Aufführungspraxis, Unterricht und Repertoirebildung.",causal_candidate,NOTATION_STORAGE,medium,de
+CLAIM_00004,TEXT_00001_CHUNK_00001,"Streaming verändert musikalische Produktion, weil Plattformlogiken Aufmerksamkeit, Songlängen, Introgestaltung und Veröffentlichungsrhythmen beeinflussen können.",causal_candidate,MEDIA_TECHNOLOGY,medium,de

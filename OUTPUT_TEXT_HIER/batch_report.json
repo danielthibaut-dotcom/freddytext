@@ -1,0 +1,28 @@
+{
+  "module": "FREDDYtext",
+  "schema_version": "0.1",
+  "exported_at_utc": "2026-06-21T08:15:27.930466+00:00",
+  "input_dir": "INPUT_HIER_REIN",
+  "output_dir": "OUTPUT_TEXT_HIER",
+  "recursive": true,
+  "files_found": 1,
+  "files_ok": 1,
+  "files_error": 0,
+  "rows": [
+    {
+      "index": 1,
+      "status": "ok",
+      "source_file": "INPUT_HIER_REIN/sample_freddy_text.md",
+      "output_folder": "OUTPUT_TEXT_HIER/0001_sample_freddy_text",
+      "sha256": "33549a8df75361b031020d5c297d7df3d818c42ab58ccdbcfe0ad60c4d20931d",
+      "raw_chars": 659,
+      "clean_chars": 658,
+      "chunks_total": 1,
+      "entities_total": 30,
+      "claims_total": 4,
+      "causal_candidates_total": 4,
+      "warnings_count": 0,
+      "error": ""
+    }
+  ]
+}

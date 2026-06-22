@@ -1,0 +1,2 @@
+index,status,source_file,output_folder,sha256,raw_chars,clean_chars,chunks_total,entities_total,claims_total,causal_candidates_total,warnings_count,error
+1,ok,INPUT_HIER_REIN/sample_freddy_text.md,OUTPUT_TEXT_HIER/0001_sample_freddy_text,33549a8df75361b031020d5c297d7df3d818c42ab58ccdbcfe0ad60c4d20931d,659,658,1,30,4,4,0,

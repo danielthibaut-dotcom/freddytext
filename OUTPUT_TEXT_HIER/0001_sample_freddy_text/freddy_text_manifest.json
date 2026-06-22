@@ -1,0 +1,43 @@
+{
+  "module": "FREDDYtext",
+  "module_id": "FREDDY.TEXT.INGEST.TEXT_BRIDGE.v0_1",
+  "schema_version": "0.1",
+  "exported_at_utc": "2026-06-21T08:15:27.928671+00:00",
+  "source": {
+    "path": "INPUT_HIER_REIN/sample_freddy_text.md",
+    "filename": "sample_freddy_text.md",
+    "sha256": "33549a8df75361b031020d5c297d7df3d818c42ab58ccdbcfe0ad60c4d20931d",
+    "size_bytes": 674,
+    "extension": ".md"
+  },
+  "ingest": {
+    "extraction_method": "plain_text_decode",
+    "raw_chars": 659,
+    "clean_chars": 658
+  },
+  "counts": {
+    "chunks_total": 1,
+    "entities_total": 30,
+    "claims_total": 4,
+    "causal_candidates_total": 4,
+    "evidence_cards_total": 4,
+    "graph_nodes_total": 40,
+    "graph_edges_total": 9
+  },
+  "warnings": [],
+  "outputs": [
+    "raw_text.txt",
+    "clean_text.txt",
+    "chunks.jsonl",
+    "simple_entities.csv",
+    "simple_claims.csv",
+    "causal_candidates.csv",
+    "evidence_cards.jsonl",
+    "freddy_import_nodes.csv",
+    "freddy_import_edges.csv",
+    "ollama_chunks.jsonl",
+    "ollama_context_cards.jsonl",
+    "ollama_retrieval_index.json",
+    "analysis_summary.md"
+  ]
+}
